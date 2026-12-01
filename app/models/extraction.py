@@ -1,5 +1,5 @@
-from sqlalchemy.orm import DeclarativeBase, Mapped, mapped_column
-from sqlalchemy import String, ForeignKey, DateTime, func, Text
+from sqlalchemy.orm import Mapped, mapped_column
+from sqlalchemy import ForeignKey, DateTime, func
 from sqlalchemy.dialects.postgresql import JSONB
 import uuid
 from datetime import datetime
